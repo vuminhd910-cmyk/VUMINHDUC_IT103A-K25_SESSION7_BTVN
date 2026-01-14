@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 150px;
+    background-color: #1eff29;
+    color: black; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.h1{
+    text-align: center;
+    text-transform: uppercase;
+    margin:0; 
+}
+.slogan{
+    text-align: center;
+    margin-top: 30px; 
+    font-style:italic; 
+    font-size: 14; 
+}

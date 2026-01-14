@@ -1,0 +1,29 @@
+.box {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.item {
+    width: 250px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid aqua;
+    font-family: Arial, sans-serif;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    transition: 0.5s;
+}
+
+.item h3 {
+    text-align: center;
+    color:aqua;
+}
+
+.item p {
+    text-align: center;
+    color: aqua; 
+}

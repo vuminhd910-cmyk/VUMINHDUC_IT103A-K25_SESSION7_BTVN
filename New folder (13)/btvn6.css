@@ -1,0 +1,40 @@
+HTML {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.item {
+    display:flex;
+}
+
+.title {
+    font-size: 30px;
+    margin-top: 20px;
+    margin-right: 100px;
+}
+
+.stiker {
+    font-size: 20px;
+    background-color: #ffe2b3;
+    color:#b36c01;
+    padding: 10px;
+    border-radius: 30px;
+    margin: 20px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.progress {
+    width: 30%;
+    height: 10px;
+    background-color: #e5e7eb; 
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #22c55e;
+    border-radius: 10px;
+}

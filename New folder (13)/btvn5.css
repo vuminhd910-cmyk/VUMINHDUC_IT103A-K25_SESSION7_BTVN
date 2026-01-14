@@ -1,0 +1,65 @@
+.form {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+form {
+    text-align: center;
+    width: 50%;
+}
+
+header {
+    background-color: #3bffef;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    position:relative;
+}
+
+.title {
+    padding: 20px;
+    text-align: center;
+    height: 40px;
+}
+
+.stiker {
+    position: absolute;
+
+    right:1px;
+
+    background: red;
+    color: white;
+
+    width: 50px;
+    height: 30px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.price {
+    color:#16d623;
+}
+
+.submit {
+    background-color: #00d9ff;
+    color:black;
+    width: 300px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+}
+
+.submit:hover {
+    background-color: blue;
+}
+
+HTML {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
